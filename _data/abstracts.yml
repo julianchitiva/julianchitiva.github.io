@@ -3,6 +3,10 @@
 # The toggle is attached to the first list item that contains the title.
 # See _includes/abstracts.html.
 
+- title: "Platform-Induced Coordination"
+  abstract: >-
+    This paper studies a platform that influences collective action by selecting which posts each user observes. Each user would like to take an action close to those of the others and to an ideal action determined by her private type and an aggregate state. Posts are non-strategic but correlated with the types of their authors, so each post carries information about the state and its author. We characterise the unique Bayes-Nash equilibrium in closed form. Two explicit networks give the minimum and maximum collective action the platform can induce. Moreover, collective action depends on the network only through the numbers of readers. Hence, many networks induce the same collective action, but they can induce different individual actions. These networks may differ for a regulator, and we compare them by welfare, polarisation and cross-type exposure. In particular, the complete network need not maximise welfare, and the segregated network need not maximise polarisation.
+
 - title: "Correcting Optimism: Informational Interventions in Affective Decision-Making"
   abstract: >-
     We develop a behavioral model of insurance choice where a rational and an
