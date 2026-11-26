@@ -29,7 +29,7 @@ Jump to [**Research**](#research), [**News and Events**](#news-and-events) or [*
 *Abstract:* This paper studies decentralised trade in networks through a sequence of Walrasian exchanges, each within a completely connected group. Agents have quasilinear HARA preferences with common curvature, and the groups that keep trading connect all agents. I show that each agent ends with the same amounts of non-numeraire goods as in the centralised market but, since each group trades at its own price, with a different amount of numeraire. Hence, the final allocation is Pareto efficient, and the sequence affects only the speed of convergence and the distribution of the numeraire. I obtain a closed-form approximation of this redistribution for repeated sequences and for random sequences. Finally, I show that larger groups need not accelerate convergence or reduce redistribution.
 
 ## Working Papers
-- Platform-Induced Coordination, joint with Penélope Hernández. 2026.
+- [Platform-Induced Coordination](https://arxiv.org/pdf/2611.34196), joint with Penélope Hernández. 2026.
 - [Correcting Optimism: Informational Interventions in Affective Decision-Making](https://www.erices.es/wp-content/uploads/2025/10/affective_decision_making.pdf), joint with Penélope Hernández and María Murgui. 2026.
 - [Continuous Social Networks](https://arxiv.org/pdf/2407.11710), joint with Xavier Venel. 2025. Extended Abstract in WINE 2024.
 
